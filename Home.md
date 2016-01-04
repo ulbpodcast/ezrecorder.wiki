@@ -1,0 +1,1 @@
+See [EZcast wiki](https://github.com/ulbpodcast/ezcast/wiki).
